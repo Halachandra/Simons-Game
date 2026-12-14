@@ -1,0 +1,50 @@
+ what is Git ?
+ Free & open source version control system
+  --> tools that help to tracks change in code
+  
+  What is Github?
+  website where we host repostories online
+
+  readme.md  -- md -> markdown
+
+
+  Using Git
+  -> Command Line(Most Popular)
+  -> IDE / Code Editors (like VSCode)
+  -> Graphical User Interface (like GitKraken)
+
+  Configuring Git
+  -> git config --global user.name "My Name"
+  -> git config --global user.email "someone@email.com"
+
+  Basic Commands
+  -> Clone - Cloning a repository on our local machine  : git clone <- some link ->
+
+  -> status - displays the state of the code  : git status
+
+  ![alt text](<Screenshot 2026-12-13 195151.png>)
+
+  # Teacher
+  Shradha kapra
+
+  # Student
+  Sigma student
+
+  # Basic Commands
+  -> add - adds new or changed files in your working directory to the Git staging area.
+
+  -> commit -it is the record of change
+        git commit -m "some message"
+        
+  -> push - upload local repo content to remote repo
+        git push origin main
+    
+
+    # Basic commands
+    -> init -used to create a new repo   : git init
+    git remote add origin <- link ->
+    git remote -v  (to verify remote)
+    git branch (to check branch)
+    git branch -M main (to rename branch)
+    git push origin main
+    
