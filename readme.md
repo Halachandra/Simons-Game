@@ -59,3 +59,16 @@
 -> git checkout <- branch name -> (to navigate)
 -> git checkout -b <- new branch name -> (to create new branch)
 -> git branch -d <- branch name ->  (to delete branch)
+->git push -u origin main (u = upstream)
+
+
+# Merging code
+ git diff <- branch name -> (to compare commits, branches, files & more)
+ git merge <- branch name-> (to merge 2 branches)
+ or
+ create a PR
+
+ # Pull Request
+ it lets you tell others about changes you've pushed to a branch in a repository on GitHub.
+
+ PR merge is also commit
