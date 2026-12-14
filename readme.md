@@ -73,4 +73,14 @@
 
  PR merge is also commit
 
+<<<<<<< HEAD
  new form
+=======
+  git pull origin main
+   used to fetch and download content from a remote repo and immediately update the local repo to match that content.
+
+# Merge Conflicts
+ An event that takes place when Git is unable to automatically resolve differences in code between two commits.
+
+ 
+>>>>>>> feature
